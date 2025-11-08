@@ -1,0 +1,73 @@
+figure(1)
+hold on
+plot3(Eta,Neta,Zeta,'-b','LineWidth',1)
+plot3(0,0,0,'*b','MarkerSize',10)
+
+plot3(EtaP,NetaP,ZetaP,'.k','MarkerSize',20)
+plot3(x1-xL1,y1,z1,'-r','LineWidth',2)            % actual CR3BP dynamic traj in Eta Neta Zeta coordinates
+
+title("Lissajous curves")
+xlabel('Eta')
+ylabel('Neta')
+zlabel('Zeta')
+axis equal
+axis([min(Eta)-0.02 max(Eta)+0.02 min(Neta)-0.01 max(Neta)+0.01  min(Zeta)-0.01 max(Zeta)+0.01 ])
+grid on
+box on
+
+figure(2)
+hold on
+plot(Eta,Neta,'-b','LineWidth',1)
+plot(0,0,'*b','MarkerSize',10)
+plot(EtaP,NetaP,'.k','MarkerSize',20)
+title("Neta vseta")
+xlabel('Eta')
+ylabel('Neta')
+axis equal
+axis([min(Eta)-0.02 max(Eta)+0.02 min(Neta)-0.01 max(Neta)+0.01])
+grid on
+box on
+
+figure(3)
+hold on
+plot(Eta,Zeta,'-b','LineWidth',1)
+plot(0,0,'*b','MarkerSize',20)
+plot(EtaP,ZetaP,'.k','MarkerSize',20)
+title("Zeta vs Eta")
+xlabel('Eta')
+ylabel('Zeta')
+%axis equal
+axis([min(Eta)-0.04 max(Eta)+0.04 min(Zeta)-0.01 max(Zeta)+0.01])
+grid on
+box on
+
+figure(4)
+hold on
+plot(Neta,Zeta,'-b','LineWidth',2)
+plot(0,0,'*b','MarkerSize',10)
+plot(NetaP,ZetaP,'.k','MarkerSize',20)
+title("Zeta vs Neta")
+xlabel('Neta')
+ylabel('Zeta')
+axis equal
+axis([min(Neta)-0.02 max(Neta)+0.02 min(Zeta)-0.01 max(Zeta)+0.01])
+grid on
+box on
+
+
+figure(5)
+hold on
+
+
+
+plot3(x1,y1,z1,'-r','LineWidth',2)
+plot3(xL1,0,0,'*r','MarkerSize',10)
+
+title("Lissajous curves")
+xlabel('Eta')
+ylabel('Neta')
+zlabel('Zeta')
+axis equal
+%axis([min(Eta)-0.02 max(Eta)+0.02 min(Neta)-0.01 max(Neta)+0.01  min(Zeta)-0.01 max(Zeta)+0.01 ])
+grid on
+box on
