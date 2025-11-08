@@ -3,11 +3,11 @@
 % periodic orbits near L1 point
 % Working good for first correction 
 clear all;clc;close all;
-!git init
-!git add .
-!git commit -m "Initial commit"
-!git remote add origin https://github.com/Ishza-1004/Eigenvalue.git
-!git push -u origin main
+% !git init
+% !git add .
+% !git commit -m "Initial commit"
+% !git remote add origin https://github.com/Ishza-1004/Eigenvalue.git
+% !git push -u origin main
 
 symbolic;
 global mu FORWARD
